@@ -1,0 +1,34 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go toolchain
+.cache/
+
+# Dependencies
+/vendor/
+
+# Go workspace file
+go.work
+
+# Environment variables
+.env
+
+# IDE-specific files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Build outputs
+/bin/
+/pkg/
+experimental-gemini-cli-project
+
+# Logs
+*.log
